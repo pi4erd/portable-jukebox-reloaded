@@ -1,5 +1,5 @@
 {
   "item.portable-jukebox-reloaded.portable_jukebox": "Portable Jukebox",
-  "item.portable-jukebox-reloaded.portable_jukebox.song_none": "No Song",
-  "item.portable-jukebox-reloaded.portable_jukebox.song_tooltip": "Song: %1$s"
+  "item.portable-jukebox-reloaded.portable_jukebox.song_none": "No Song.",
+  "item.portable-jukebox-reloaded.portable_jukebox.song_tooltip": "Song: %1$s. Shift + RightClick to take out."
 }
