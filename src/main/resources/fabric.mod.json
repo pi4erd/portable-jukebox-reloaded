@@ -3,9 +3,9 @@
 	"id": "portable-jukebox-reloaded",
 	"version": "${version}",
 	"name": "Portable Jukebox Reloaded",
-	"description": "This is an example description! Tell everyone what your mod is about!",
+	"description": "",
 	"authors": [
-		"Me!"
+		"pi4erd"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
