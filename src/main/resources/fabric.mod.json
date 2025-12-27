@@ -1,0 +1,41 @@
+{
+	"schemaVersion": 1,
+	"id": "portable-jukebox-reloaded",
+	"version": "${version}",
+	"name": "Portable Jukebox Reloaded",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/portable-jukebox-reloaded/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.migstudio.PortableJukeboxReloaded"
+		],
+		"client": [
+			"com.migstudio.PortableJukeboxReloadedClient"
+		],
+		"fabric-datagen": [
+			"com.migstudio.PortableJukeboxReloadedDataGenerator"
+		]
+	},
+	"mixins": [
+		"portable-jukebox-reloaded.mixins.json",
+		{
+			"config": "portable-jukebox-reloaded.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:jukebox"
+  ],
+  "result": {
+    "count": 1,
+    "id": "portable-jukebox-reloaded:portable_jukebox"
+  }
+}
